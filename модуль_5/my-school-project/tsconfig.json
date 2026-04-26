@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target": "es6", // Компилировать в современный JavaScript
+    "outDir": "./dist", // Сохранять .js файлы в папку dist
+    "strict": true, // Включить строгие проверки
+    "module": "commonjs" // Формат для Node.js
+  },
+  "include": ["*.ts"] // Компилировать все .ts файлы
+}
